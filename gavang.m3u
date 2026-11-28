@@ -1,26 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhk9ejkr1g.png" group-title="Gavang",28/11 23:15 | Angers SCO vs RC Lens
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8dl7dqwz.png" group-title="Gavang",29/11 00:00 | Torino vs Lazio
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6zjdkqg8.png" group-title="Gavang",29/11 00:30 | Ipswich Town vs Aston Villa
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjep7vm2w.png" group-title="Gavang",29/11 00:30 | Elche CF vs Atletico Madrid
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whw4dy5ryo.png" group-title="Gavang",29/11 00:30 | VfB Stuttgart vs Eintracht Frankfurt
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjd59lm2w.png" group-title="Gavang",29/11 00:45 | PSV Eindhoven vs Go Ahead Eagles
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6z351qg8.png" group-title="Gavang",29/11 02:45 | Inter Milan vs Genoa
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxd493qo9.png" group-title="Gavang",29/11 02:45 | Havre Athletic Club vs RC Strasbourg Alsace
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4jezxr8k.png" group-title="Gavang",29/11 02:45 | OGC Nice vs Troyes
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkdjezrz8.png" group-title="Gavang",29/11 02:45 | Paris Saint Germain vs Lorient
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whw4e0jryo.png" group-title="Gavang",29/11 03:00 | Real Madrid vs Deportivo Alavés
-https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4hy7n2lq0j.png" group-title="Gavang",29/11 06:00 | Velez Sarsfield vs CA Independiente
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6o806q86.png" group-title="Gavang",29/11 07:00 | Botafogo - RJ vs Bahia - BA
