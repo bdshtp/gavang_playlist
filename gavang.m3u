@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4hy7n2lq0j.png" group-title="Gavang",29/11 06:00 | Velez Sarsfield vs CA Independiente
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6o806q86.png" group-title="Gavang",29/11 07:00 | Botafogo - RJ vs Bahia - BA
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2vlvxrep.png" group-title="Gavang",29/11 08:00 | Atlas vs Toluca
-https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1gh94642moe.png" group-title="Gavang",29/11 10:10 | Club America vs Rayados de Monterrey
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2v8y0rep.png" group-title="Gavang",29/11 12:00 | Ulsan HD FC vs Jeonbuk Hyundai Motors
@@ -109,6 +103,8 @@ https://live2.zktsva.app/live/432017.m3u8
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghgoyk8m0v.png" group-title="Gavang",30/11 21:00 | Northeast United FC vs Minerva Punjab
 https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2z1x9rep.png" group-title="Gavang",30/11 21:20 | Al-Salibikhaet vs Al Qadisiya SC
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhky732r1g.png" group-title="Gavang",30/11 22:00 | FC Metalurgi Rustavi vs Spaeri FC
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6z3jzmoj.png" group-title="Gavang",30/11 22:00 | Torpedo Kutaisi vs Gagra FC
@@ -131,5 +127,3 @@ https://live2.zktsva.app/live/294335.m3u8
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyh8lzolr1g.png" group-title="Gavang",30/11 23:40 | Kazma vs Al Fahaheel SC
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2z1x9rep.png" group-title="Gavang",30/11 23:40 | Al-Salibikhaet vs Al Qadisiya SC
-https://live2.zktsva.app/live/741294.m3u8
