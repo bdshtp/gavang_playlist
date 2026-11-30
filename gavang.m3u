@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hnewd4qdy.png" group-title="Gavang",30/11 02:45 | Como vs Juventus
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h614jnq86.png" group-title="Gavang",30/11 02:45 | Lyon vs AS Monaco
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhg410vrep.png" group-title="Gavang",30/11 03:00 | Real Sociedad vs Sevilla FC
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhy8j7yryk.png" group-title="Gavang",30/11 03:30 | FC Porto vs Sporting CP
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2v70grep.png" group-title="Gavang",30/11 06:30 | Dep.Independiente Medellin vs Deportiva Once Caldas
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4hy8g86q86.png" group-title="Gavang",30/11 08:00 | Club Deportivo Guadalajara vs Pachuca
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h8olo6qo9.png" group-title="Gavang",30/11 10:00 | Cruz Azul vs Club Leon
