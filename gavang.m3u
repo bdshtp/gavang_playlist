@@ -1,34 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe6x5kr6o.png" group-title="Gavang",06/12 22:15 | Athletic Club vs Real Madrid
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkde5lr1g.png" group-title="Gavang",06/12 22:30 | Rio Ave vs Casa Pia AC
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwyxy0ryo.png" group-title="Gavang",06/12 23:00 | Trabzonspor vs Corum FK
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hneydjqdy.png" group-title="Gavang",06/12 23:15 | Stade Rennais FC vs Stade Brestois 29
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h61n9yq86.png" group-title="Gavang",06/12 23:30 | Tottenham Hotspur vs Arsenal
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghnj03nm0v.png" group-title="Gavang",06/12 23:30 | SV 07 Elversberg vs VfB Stuttgart
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdk42m2w.png" group-title="Gavang",07/12 00:00 | Juventus vs Udinese
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjd86km2w.png" group-title="Gavang",07/12 00:00 | AC Horsens vs FC Copenhagen
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhn6dpyqvy.png" group-title="Gavang",07/12 00:30 | Getafe vs Valencia CF
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyoe5gryk.png" group-title="Gavang",07/12 00:30 | AD Ceuta vs Albacete Balompié SAD
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgvp0kq82.png" group-title="Gavang",07/12 01:00 | Estoril vs Vitoria Guimaraes
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whw2vxnryo.png" group-title="Gavang",07/12 01:15 | Ham-Kam vs Sandefjord
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgdv79rep.png" group-title="Gavang",07/12 02:45 | AC Milan vs Parma
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1jvneq0j.png" group-title="Gavang",07/12 02:45 | Marseille vs OGC Nice
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjep3vm2w.png" group-title="Gavang",07/12 03:00 | Atletico Madrid vs Real Betis
-https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h8002gqo9.png" group-title="Gavang",07/12 05:00 | River Plate vs CA Independiente
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghkgpg4r6o.png" group-title="Gavang",07/12 06:30 | Vancouver Whitecaps vs San Jose Earthquakes
@@ -101,6 +71,8 @@ https://live2.zktsva.app/live/303098.m3u8
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk5l62md7.png" group-title="Gavang",08/12 06:00 | Independiente Petrolero vs The Strongest
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn3yxem0v.png" group-title="Gavang",08/12 15:30 | Persatuan Sepakbola Makassar vs Persatuan sepak bola Indonesia Kediri
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghl6dy3moe.png" group-title="Gavang",08/12 15:30 | Persiba Balikpapan vs Persis Solo FC
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5lk8xql0.png" group-title="Gavang",08/12 17:00 | Baku Sporting FK vs PFK Zaqatala
