@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h8002gqo9.png" group-title="Gavang",07/12 05:00 | River Plate vs CA Independiente
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghkgpg4r6o.png" group-title="Gavang",07/12 06:30 | Vancouver Whitecaps vs San Jose Earthquakes
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllh4eewdqvy.png" group-title="Gavang",07/12 07:00 | LD Alajuelense vs CS Cartagines
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghgkk82m0v.png" group-title="Gavang",07/12 08:00 | CA Rosario Central vs Boca Juniors
-https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyh844jjr1g.png" group-title="Gavang",07/12 09:07 | Club Deportivo Guadalajara vs Rayados de Monterrey
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1nj8zq0j.png" group-title="Gavang",07/12 15:30 | Persiku Kudus vs Sumsel United
@@ -25,6 +17,8 @@ https://live2.zktsva.app/live/300523.m3u8
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkzod6rz8.png" group-title="Gavang",07/12 19:15 | Al Zulfi vs Damac
 https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergphko3l0r8k.png" group-title="Gavang",07/12 20:00 | Nagaland vs Chanmari FC
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk5l9omd7.png" group-title="Gavang",07/12 20:00 | Japan U17 vs France U17
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn2d93m0v.png" group-title="Gavang",07/12 20:40 | Abha vs Al Kholood
