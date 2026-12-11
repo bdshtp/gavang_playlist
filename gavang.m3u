@@ -1,36 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjl4k8m2w.png" group-title="Gavang",11/12 03:00 | AC Milan vs Sunderland
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgn87gq82.png" group-title="Gavang",11/12 03:00 | Bournemouth AFC vs FC Viktoria Plzeň
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hx9lkoqo9.png" group-title="Gavang",11/12 03:00 | Brighton Hove Albion vs AS Monaco
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hnxdl7qdy.png" group-title="Gavang",11/12 03:00 | Real Sociedad vs SCU Torreense
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhy6d1vryk.png" group-title="Gavang",11/12 03:00 | Benfica vs OFI Crete FC
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn8lx2m0v.png" group-title="Gavang",11/12 03:00 | Levski Sofia vs Lillestrom
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohlw8ndq1z.png" group-title="Gavang",11/12 03:00 | Lyon vs Union Saint-Gilloise
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgn8x9q82.png" group-title="Gavang",11/12 03:00 | Sint-Truidense vs AFC Ajax
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkjpo3r1g.png" group-title="Gavang",11/12 03:00 | Thun vs KAA Gent
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgv76nr51.png" group-title="Gavang",11/12 03:15 | Bayer 04 Leverkusen vs Besiktas JK
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnhn6og6m7v.png" group-title="Gavang",11/12 07:00 | Independiente del Valle vs CD Universidad Católica
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhl197kryk.png" group-title="Gavang",11/12 09:00 | Sporting FC vs CS Cartagines
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk5448md7.png" group-title="Gavang",11/12 09:00 | Cruz Azul vs Club Deportivo Guadalajara
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hnx4e7qdy.png" group-title="Gavang",11/12 15:00 | WS Wanderers Women vs Newcastle Jets Women
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h80k8gqo9.png" group-title="Gavang",11/12 15:30 | Preston Lions vs South Melbourne
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h638xvq86.png" group-title="Gavang",11/12 15:40 | Adelaide United vs Macarthur FC
-https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgp3j0r51.png" group-title="Gavang",11/12 17:00 | Shamakhi FK vs Sumgayit FK
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvx8ekmd7.png" group-title="Gavang",11/12 17:00 | Van Hien University vs Thep Can Tho
@@ -143,3 +111,85 @@ https://live2.zktsva.app/live/796315.m3u8
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6zk76qg8.png" group-title="Gavang",12/12 23:15 | Paris Saint Germain vs Paris FC
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhk97jlr1g.png" group-title="Gavang",13/12 00:00 | Lecce vs Sassuolo
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhny6k9qvy.png" group-title="Gavang",13/12 00:30 | Manchester City vs Chelsea
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph46pwnr8k.png" group-title="Gavang",13/12 00:30 | Malaga vs FC Barcelona
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh59457ql0.png" group-title="Gavang",13/12 00:30 | Borussia Monchengladbach vs Eintracht Frankfurt
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgkegyq82.png" group-title="Gavang",13/12 00:30 | Al Nassr vs Al Shabab
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6z3e1qg8.png" group-title="Gavang",13/12 02:45 | Como vs Bologna
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhywjd2ryk.png" group-title="Gavang",13/12 02:45 | Angers SCO vs RC Strasbourg Alsace
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheo8y3r6o.png" group-title="Gavang",13/12 02:45 | Stade Brestois 29 vs Troyes
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdw47m2w.png" group-title="Gavang",13/12 02:45 | Havre Athletic Club vs Le Mans
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6n9zvmoj.png" group-title="Gavang",13/12 03:00 | Real Betis vs Racing Santander
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergphk355yr8k.png" group-title="Gavang",13/12 05:00 | CA Rosario Central vs River Plate
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehj6d4er51.png" group-title="Gavang",13/12 06:30 | New England Revolution vs Charlotte FC
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1hd3l80moj.png" group-title="Gavang",13/12 08:00 | Monterrey Women vs Chivas Guadalajara Women
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryoh7y5j5q1z.png" group-title="Gavang",13/12 09:00 | Vancouver Whitecaps vs St. Louis City SC
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheoll9r6o.png" group-title="Gavang",13/12 13:00 | Nagoya Grampus vs Mito Hollyhock
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxdwweqo9.png" group-title="Gavang",13/12 13:00 | Urawa Red Diamonds vs Kawasaki Frontale
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5d6vgql0.png" group-title="Gavang",13/12 13:00 | Avispa Fukuoka vs FC Tokyo
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8v9d5qwz.png" group-title="Gavang",13/12 13:00 | Central Coast Mariners Women vs Brisbane Roar Women
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh65391qg8.png" group-title="Gavang",13/12 15:00 | Western Sydney Wanderers FC vs Wellington Phoenix
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohlz6g8q1z.png" group-title="Gavang",13/12 15:30 | Java United F.C. vs Persatuan Sepakbola Makassar
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghey3o4r6o.png" group-title="Gavang",13/12 17:00 | CLB Thanh Hoa vs Cong An Ho Chi Minh City
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hky9yvrz8.png" group-title="Gavang",13/12 17:30 | Kocaelispor vs Genclerbirligi S.K.
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4jogpr8k.png" group-title="Gavang",13/12 18:30 | Lazio vs AS Roma
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj48dom2w.png" group-title="Gavang",13/12 19:15 | Cong An Ha Noi FC vs Hoang Anh Gia Lai
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh9022zm7v.png" group-title="Gavang",13/12 19:30 | VfL Bochum 1848 vs 1. FC Heidenheim 1846
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkxz2pr1g.png" group-title="Gavang",13/12 20:00 | Atletico Madrid vs Valencia CF
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4xyxjr8k.png" group-title="Gavang",13/12 20:00 | Goztepe vs Konyaspor
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h68k9zmoj.png" group-title="Gavang",13/12 20:30 | Groningen vs Feyenoord
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4j5pjr8k.png" group-title="Gavang",13/12 20:30 | Willem II vs ADO Den Haag
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8dl2dqwz.png" group-title="Gavang",13/12 21:00 | Inter Milan vs Torino
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8d37zqwz.png" group-title="Gavang",13/12 21:00 | Lorient vs LOSC Lille
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgzk1zr51.png" group-title="Gavang",13/12 21:00 | Arsenal vs Bournemouth AFC
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5d91yql0.png" group-title="Gavang",13/12 21:00 | Brighton Hove Albion vs Everton
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghge92wq82.png" group-title="Gavang",13/12 21:00 | Sunderland vs Nottingham Forest
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkvp22rz8.png" group-title="Gavang",13/12 21:30 | 1. FSV Mainz 05 vs SC Freiburg
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhg41wvrep.png" group-title="Gavang",13/12 22:15 | RC Deportivo vs Athletic Club
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6p42vq86.png" group-title="Gavang",13/12 22:30 | Casa Pia AC vs Nacional da Madeira
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgep83q82.png" group-title="Gavang",13/12 23:15 | Stade Rennais FC vs AS Monaco
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvdo1jmd7.png" group-title="Gavang",13/12 23:30 | Coventry City vs Aston Villa
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6n76lq86.png" group-title="Gavang",13/12 23:30 | TSG Hoffenheim vs FC Bayern Munich
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hne5odqdy.png" group-title="Gavang",14/12 02:00 | Crystal Palace vs Manchester United
+https://live2.zktsva.app/live/126492.m3u8
