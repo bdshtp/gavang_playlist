@@ -1,32 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj1y9pm2w.png" group-title="Gavang",16/12 15:30 | Persatuan Sepakbola Indonesia Jakarta vs Madura United
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyw5yvryk.png" group-title="Gavang",16/12 17:00 | Kashima Antlers vs Machida Zelvia
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheolk9r6o.png" group-title="Gavang",16/12 17:00 | Gamba Osaka vs Kashiwa Reysol
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj41wvm2w.png" group-title="Gavang",16/12 17:00 | Shahdagh Qusar vs Al Shimali
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdzx8m2w.png" group-title="Gavang",16/12 18:00 | Kyoto Sanga vs Vissel Kobe
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh876deqwz.png" group-title="Gavang",16/12 18:00 | Song Lam Nghe An vs SHB Da Nang
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhnv1y8qvy.png" group-title="Gavang",16/12 18:00 | Thep Xanh Nam Dinh FC vs Bac Ninh
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5l5epql0.png" group-title="Gavang",16/12 18:00 | Cong An Ho Chi Minh City vs Kuching City FC
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh9xln2qwz.png" group-title="Gavang",16/12 18:00 | Manila Digger FC vs Buriram United
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhlp89yryk.png" group-title="Gavang",16/12 18:30 | Chennaiyin FC vs Inter Kashi
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhk9pjzr1g.png" group-title="Gavang",16/12 19:00 | Borneo FC Samarinda vs Ratchaburi FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5okdvql0.png" group-title="Gavang",16/12 19:10 | Al-Anwar Club vs Al-Jabalain
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1pdj8q0j.png" group-title="Gavang",16/12 19:25 | Al-Jandal vs Al-Orobah FC
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhv9jdpmd7.png" group-title="Gavang",16/12 19:40 | Al Okhdood vs Al Jeel
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7h4k2j4qdy.png" group-title="Gavang",16/12 21:00 | Odisha FC vs SC Delhi
 https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkv9ker1g.png" group-title="Gavang",16/12 21:30 | Al Fateh vs Al Kholood
@@ -97,3 +69,55 @@ https://live2.zktsva.app/live/301238.m3u8
 https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phxo3nxm2w.png" group-title="Gavang",17/12 22:10 | Al Seeb SC vs Oman Club
 https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxedx7qo9.png" group-title="Gavang",17/12 23:00 | Al Hilal vs Abha
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehj6lkjr51.png" group-title="Gavang",18/12 01:00 | Cadiz CF vs Sporting Gijon
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryoh7yn0pq1z.png" group-title="Gavang",18/12 01:00 | Andorra CF vs Tenerife
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghldy0vmoe.png" group-title="Gavang",18/12 02:00 | Wisla Plock vs Lech Poznan
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohlw8kyq1z.png" group-title="Gavang",18/12 03:00 | Panathinaikos vs Brighton Hove Albion
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhy6d9xryk.png" group-title="Gavang",18/12 03:00 | AFC Ajax vs Getafe
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhv2x1nmd7.png" group-title="Gavang",18/12 03:00 | Atalanta vs Mjallby AIF
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hnxdo7qdy.png" group-title="Gavang",18/12 03:00 | AS Monaco vs Lincoln Red Imps FC
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hx9l7oqo9.png" group-title="Gavang",18/12 03:00 | Sporting Braga vs Egnatia
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09h5lpy2rz8.png" group-title="Gavang",18/12 03:00 | Fleetwood Town vs Everton
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phxo9dlm2w.png" group-title="Gavang",18/12 03:00 | Real Avila CF vs Real Madrid
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6n149qg8.png" group-title="Gavang",18/12 15:30 | Persatuan sepak bola Indonesia Kediri vs Java United F.C.
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghglvxwq82.png" group-title="Gavang",18/12 15:30 | PSS Sleman vs Persatuan Sepakbola Indonesia Jepara
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohl8364q1z.png" group-title="Gavang",18/12 15:30 | Rans Nusantara FC vs Persis Solo FC
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehg7wywr51.png" group-title="Gavang",18/12 15:30 | Lâm Đồng vs Thai Nguyen
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgpn3dr51.png" group-title="Gavang",18/12 15:40 | Sydney FC vs Perth Glory
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhnv310qvy.png" group-title="Gavang",18/12 17:00 | Binh Minh Sai Gon vs PVF-CAND FC
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6729nqg8.png" group-title="Gavang",18/12 18:00 | Quy Nhon United vs Xuan Thien Phu Tho
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh9wokjm7v.png" group-title="Gavang",18/12 19:00 | Bali United vs PSIM Yogyakarta
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn3y7em0v.png" group-title="Gavang",18/12 19:00 | Persita Tangerang vs Persebaya Surabaya
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh9vpgdm7v.png" group-title="Gavang",18/12 19:00 | Semen Padang vs PSGC Ciamis
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghnlpd6m0v.png" group-title="Gavang",18/12 19:15 | The Cong-Viettel vs Hoang Anh Gia Lai
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgpx7xr51.png" group-title="Gavang",18/12 20:00 | Star City Football Club vs DPMM FC
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghljdlkmoe.png" group-title="Gavang",18/12 20:00 | Al Khaleej vs Diraiyah
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09h5nk12rz8.png" group-title="Gavang",18/12 20:30 | Al Helal Al-Sahely vs Sabbab Al-Bida'a
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllh4ep9wqvy.png" group-title="Gavang",18/12 23:00 | Al-Salt vs Al-Faisaly Amman
+https://live2.zktsva.app/live/306290.m3u8
