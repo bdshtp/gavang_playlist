@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1hd54njmoj.png" group-title="Gavang",17/12 07:30 | Atletico Bucaramanga vs Independiente Santa Fe
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh82yg0qwz.png" group-title="Gavang",17/12 15:30 | Persatuan Sepakbola Makassar vs Garudayaksa FC
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh679z4qg8.png" group-title="Gavang",17/12 17:00 | CLB Thanh Hoa vs Hanoi FC
@@ -35,6 +33,8 @@ https://live2.zktsva.app/live/301238.m3u8
 https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phxo3nxm2w.png" group-title="Gavang",17/12 22:10 | Al Seeb SC vs Oman Club
 https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnhnye2wm7v.png" group-title="Gavang",17/12 22:45 | Al-Arabi SC (Kuwait) vs Al-Salmiya
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxedx7qo9.png" group-title="Gavang",17/12 23:00 | Al Hilal vs Abha
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehj6lkjr51.png" group-title="Gavang",18/12 01:00 | Cadiz CF vs Sporting Gijon
