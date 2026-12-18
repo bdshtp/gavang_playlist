@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheo22gr6o.png" group-title="Gavang",19/12 02:00 | SC Telstar vs Willem II
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe62e1r6o.png" group-title="Gavang",19/12 02:30 | FC Bayern Munich vs SV Werder Bremen
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghld4w3moe.png" group-title="Gavang",19/12 02:45 | Lecce vs Inter Milan
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghg9zpkq82.png" group-title="Gavang",19/12 03:00 | West Bromwich Albion vs Sheffield United
-https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllh4ep4oqvy.png" group-title="Gavang",19/12 09:00 | Vancouver Whitecaps vs New England Revolution
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh9p49nm7v.png" group-title="Gavang",19/12 11:00 | JEF United Ichihara Chiba vs Cerezo Osaka
