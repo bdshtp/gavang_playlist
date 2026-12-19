@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1j7ngq0j.png" group-title="Gavang",20/12 00:00 | AC Milan vs Como
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkhyo4x0qg8.png" group-title="Gavang",20/12 00:00 | Voltigeurs Chateaubriant vs Stade Brestois 29
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9wh59ge5ryo.png" group-title="Gavang",20/12 00:00 | Racing Club de France vs Havre Athletic Club
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkdv7orz8.png" group-title="Gavang",20/12 00:30 | Liverpool vs Tottenham Hotspur
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjepzvm2w.png" group-title="Gavang",20/12 00:30 | CA Osasuna vs Villarreal CF
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6jgyvqg8.png" group-title="Gavang",20/12 00:30 | RB Leipzig vs Borussia Dortmund
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvywe3md7.png" group-title="Gavang",20/12 01:00 | Alverca vs Gil Vicente
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8kj1kqwz.png" group-title="Gavang",20/12 02:30 | VfL Bochum 1848 vs 1. FC Magdeburg
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hn5o7nqdy.png" group-title="Gavang",20/12 03:00 | FC Barcelona vs Real Sociedad
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1hd519emoj.png" group-title="Gavang",20/12 03:00 | Saint-Pierre Milizac vs Paris Saint Germain
