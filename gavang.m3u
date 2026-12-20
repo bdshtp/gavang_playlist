@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghed830r6o.png" group-title="Gavang",21/12 01:00 | CF Estrela Amadora SAD vs Maritimo
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohl0d77q1z.png" group-title="Gavang",21/12 01:30 | Schalke 04 vs Borussia Monchengladbach
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyw22pryk.png" group-title="Gavang",21/12 02:00 | PSV Eindhoven vs PEC Zwolle
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdkl2m2w.png" group-title="Gavang",21/12 02:45 | Atalanta vs Napoli
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyov55ryk.png" group-title="Gavang",21/12 03:00 | RC Deportivo vs Real Madrid
-https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryoh7y14lq1z.png" group-title="Gavang",21/12 07:00 | CSD Municipal vs Xelaju MC
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhn0216qvy.png" group-title="Gavang",21/12 15:00 | Macarthur FC vs Central Coast Mariners
@@ -119,9 +109,9 @@ https://live2.zktsva.app/live/301263.m3u8
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh9408lqwz.png" group-title="Gavang",22/12 22:00 | Adana 01 FK vs Amedspor
 https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phxo5xgm2w.png" group-title="Gavang",22/12 22:10 | Al-Msnaa vs Al Seeb SC
-https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6l2n1moj.png" group-title="Gavang",22/12 22:25 | Jeddah Sports Club vs Al-Anwar Club
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phxo5xgm2w.png" group-title="Gavang",22/12 22:30 | Al-Msnaa vs Al Seeb SC
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzgh372gpq82.png" group-title="Gavang",22/12 22:30 | İstanbul Başakşehir FK vs Bursaspor
 https://live2.zktsva.app/live/796315.m3u8
