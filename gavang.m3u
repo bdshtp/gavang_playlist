@@ -1,44 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhy8e4pryk.png" group-title="Gavang",20/12 17:30 | Genclerbirligi S.K. vs Corum FK
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whw1xlxryo.png" group-title="Gavang",20/12 18:00 | Dong Nai vs Song Lam Nghe An
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvd41xmd7.png" group-title="Gavang",20/12 18:15 | NEC Nijmegen vs ADO Den Haag
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4jo9pr8k.png" group-title="Gavang",20/12 18:30 | Fiorentina vs Bologna
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgdj22rep.png" group-title="Gavang",20/12 19:00 | Aberdeen F.C. vs Celtic FC
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyo728ryk.png" group-title="Gavang",20/12 19:30 | Hannover 96 vs 1. FC Kaiserslautern
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8k1nwqwz.png" group-title="Gavang",20/12 20:00 | Rayo Vallecano vs Malaga
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5d41kql0.png" group-title="Gavang",20/12 20:30 | Feyenoord vs FC Twente Enschede
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2931drep.png" group-title="Gavang",20/12 20:45 | Lyon vs Nancy
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h80jkpqo9.png" group-title="Gavang",20/12 20:45 | Paris FC vs Sochaux
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5d32pql0.png" group-title="Gavang",20/12 21:00 | Venezia vs Monza
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgzn7dr51.png" group-title="Gavang",20/12 21:00 | Torino vs Cagliari
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgd4njrep.png" group-title="Gavang",20/12 21:00 | Brighton Hove Albion vs Ipswich Town
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheo63pr6o.png" group-title="Gavang",20/12 21:00 | Sunderland vs Crystal Palace
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4j6dor8k.png" group-title="Gavang",20/12 21:00 | Nottingham Forest vs Everton
 https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheo63pr6o.png" group-title="Gavang",20/12 21:00 | Sunderland vs Crystal Palace
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgzn7dr51.png" group-title="Gavang",20/12 21:00 | Torino vs Cagliari
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6nkd9moj.png" group-title="Gavang",20/12 21:30 | SC Freiburg vs VfB Stuttgart
 https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4j7k6r8k.png" group-title="Gavang",20/12 21:30 | Rangers F.C. vs Heart of Midlothian F.C.
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvo137md7.png" group-title="Gavang",20/12 22:15 | RC Celta vs Atletico Madrid
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1lxlwq0j.png" group-title="Gavang",20/12 23:00 | Besiktas JK vs Caykur Rizespor
-https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh9lxl8qwz.png" group-title="Gavang",20/12 23:00 | Al Nassr vs Al Kholood
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghlz9k2moe.png" group-title="Gavang",20/12 23:10 | Hibernian Women vs Glasgow Rangers Women
-https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1lxlwq0j.png" group-title="Gavang",20/12 23:00 | Besiktas JK vs Caykur Rizespor
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1jo97q0j.png" group-title="Gavang",20/12 23:30 | Arsenal vs Manchester United
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkvp52rz8.png" group-title="Gavang",20/12 23:30 | 1. FC Union Berlin vs TSG Hoffenheim
@@ -109,6 +85,8 @@ https://live2.zktsva.app/live/796315.m3u8
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8y6p3qwz.png" group-title="Gavang",22/12 00:00 | Trabzonspor vs Kocaelispor
 https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgwgk2r51.png" group-title="Gavang",22/12 00:00 | Manisa Futbol Kulübü vs Sariyer
+https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6nllgq86.png" group-title="Gavang",22/12 01:00 | CS Universitatea Craiova vs FC Otelul Galati
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhng816qvy.png" group-title="Gavang",22/12 01:45 | Rio Ave vs Benfica
