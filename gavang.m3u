@@ -1,32 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4j6dor8k.png" group-title="Gavang",20/12 21:00 | Nottingham Forest vs Everton
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8gheo63pr6o.png" group-title="Gavang",20/12 21:00 | Sunderland vs Crystal Palace
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgzn7dr51.png" group-title="Gavang",20/12 21:00 | Torino vs Cagliari
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6nkd9moj.png" group-title="Gavang",20/12 21:30 | SC Freiburg vs VfB Stuttgart
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4j7k6r8k.png" group-title="Gavang",20/12 21:30 | Rangers F.C. vs Heart of Midlothian F.C.
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvo137md7.png" group-title="Gavang",20/12 22:15 | RC Celta vs Atletico Madrid
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh9lxl8qwz.png" group-title="Gavang",20/12 23:00 | Al Nassr vs Al Kholood
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1lxlwq0j.png" group-title="Gavang",20/12 23:00 | Besiktas JK vs Caykur Rizespor
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1jo97q0j.png" group-title="Gavang",20/12 23:30 | Arsenal vs Manchester United
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkvp52rz8.png" group-title="Gavang",20/12 23:30 | 1. FC Union Berlin vs TSG Hoffenheim
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwlkj1ryo.png" group-title="Gavang",21/12 00:00 | Genoa vs Udinese
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghge9ljq82.png" group-title="Gavang",21/12 00:30 | Union Saint-Gilloise vs Club Brugge
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5916xql0.png" group-title="Gavang",21/12 00:30 | Deportivo Alavés vs Elche CF
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe6xlkr6o.png" group-title="Gavang",21/12 00:30 | Getafe vs Levante
-https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghed830r6o.png" group-title="Gavang",21/12 01:00 | CF Estrela Amadora SAD vs Maritimo
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohl0d77q1z.png" group-title="Gavang",21/12 01:30 | Schalke 04 vs Borussia Monchengladbach
