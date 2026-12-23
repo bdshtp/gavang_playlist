@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1hd56k9moj.png" group-title="Gavang",23/12 09:00 | Club America Women vs Monterrey Women
-https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehg5wlvr51.png" group-title="Gavang",23/12 15:30 | Madura United vs Persita Tangerang
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh94jg2qwz.png" group-title="Gavang",23/12 16:30 | Machida Zelvia vs Kashiwa Reysol
@@ -87,6 +85,8 @@ https://live2.zktsva.app/live/432017.m3u8
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh9xp7xqwz.png" group-title="Gavang",24/12 19:50 | Al-Nasr Dubai vs Khor Fakkan SSC
 https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkjnk6r1g.png" group-title="Gavang",24/12 20:00 | Olympique de Beja vs CS Sfaxien
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hke331rz8.png" group-title="Gavang",24/12 20:00 | Al-Kahraba Club vs Mosul FC
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergphk35wkr8k.png" group-title="Gavang",24/12 21:00 | Goztepe vs Corum FK
