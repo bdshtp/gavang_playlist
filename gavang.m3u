@@ -1,28 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghldz0zmoe.png" group-title="Gavang",26/12 22:00 | Tottenham Hotspur vs Bournemouth AFC
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkdv3nrz8.png" group-title="Gavang",26/12 22:00 | Fulham vs Brighton Hove Albion
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5d9p0ql0.png" group-title="Gavang",26/12 22:00 | Everton vs Sunderland
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghge9wwq82.png" group-title="Gavang",26/12 22:00 | Ipswich Town vs Brentford
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgk4ldr51.png" group-title="Gavang",26/12 22:00 | West Ham United vs Norwich City
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1o20gq0j.png" group-title="Gavang",26/12 22:00 | Wolverhampton Wanderers vs Swansea City
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgz9jpr51.png" group-title="Gavang",26/12 22:00 | Celtic FC vs Motherwell F.C.
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghldzw7moe.png" group-title="Gavang",26/12 22:00 | KV Kortrijk vs Cercle Brugge
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn2po3m0v.png" group-title="Gavang",26/12 23:15 | Avellino vs Juve Stabia
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h68n29moj.png" group-title="Gavang",27/12 00:15 | Oud-Heverlee Leuven vs KVC Westerlo
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjde7pm2w.png" group-title="Gavang",27/12 00:30 | Hull City vs Liverpool
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvdp86md7.png" group-title="Gavang",27/12 00:45 | Kilmarnock F.C. vs Rangers F.C.
-https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghndj3vm0v.png" group-title="Gavang",27/12 02:45 | Standard Liege vs Union Saint-Gilloise
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxdp5nqo9.png" group-title="Gavang",27/12 02:45 | RAAL La Louvière vs SK Beveren
