@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h8onzxqo9.png" group-title="Gavang",26/12 14:00 | Lee Man vs Kowloon City
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5ky10ql0.png" group-title="Gavang",26/12 15:30 | Bali United vs Persebaya Surabaya
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1dlz7q0j.png" group-title="Gavang",26/12 15:30 | Java United F.C. vs Dewa United FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgkv09rep.png" group-title="Gavang",26/12 15:40 | Western Sydney Wanderers FC vs Newcastle Jets
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8pev5qwz.png" group-title="Gavang",26/12 18:00 | Buriram United vs True Bangkok United
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj60lxm2w.png" group-title="Gavang",26/12 18:30 | PT Prachuap FC vs Ayutthaya United
@@ -63,10 +55,14 @@ https://live2.zktsva.app/live/301263.m3u8
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4hyeo56q86.png" group-title="Gavang",27/12 09:00 | CS Cartagines vs LD Alajuelense
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhl1471ryk.png" group-title="Gavang",27/12 11:10 | Kashiwa Reysol vs Gamba Osaka
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwj5l3ryo.png" group-title="Gavang",27/12 11:15 | Melbourne City Women vs Sydney FC Women
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkj89jr1g.png" group-title="Gavang",27/12 12:50 | Adelaide United Women vs Central Coast Mariners Women
 https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk59g0md7.png" group-title="Gavang",27/12 13:05 | Kashima Antlers vs Yokohama FC
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5o3xpql0.png" group-title="Gavang",27/12 14:00 | Melbourne City vs Auckland FC
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh82y10qwz.png" group-title="Gavang",27/12 15:30 | Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri
