@@ -1,34 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwj5l3ryo.png" group-title="Gavang",27/12 11:15 | Melbourne City Women vs Sydney FC Women
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkj89jr1g.png" group-title="Gavang",27/12 12:50 | Adelaide United Women vs Central Coast Mariners Women
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk59g0md7.png" group-title="Gavang",27/12 13:05 | Kashima Antlers vs Yokohama FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5o3xpql0.png" group-title="Gavang",27/12 14:00 | Melbourne City vs Auckland FC
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh82y10qwz.png" group-title="Gavang",27/12 15:30 | Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8pl8vqwz.png" group-title="Gavang",27/12 16:00 | Adelaide United vs Central Coast Mariners
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgvzlxq82.png" group-title="Gavang",27/12 18:00 | GD Chaves vs SCU Torreense
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh65dezqg8.png" group-title="Gavang",27/12 18:00 | Chonburi FC vs Sukhothai FC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgkzn9q82.png" group-title="Gavang",27/12 18:00 | Ratchaburi FC vs Rasisalai United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh97z8om7v.png" group-title="Gavang",27/12 18:30 | Sisaket United vs Pattani
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghlj74nmoe.png" group-title="Gavang",27/12 18:30 | Modena vs Palermo
-https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1j6ynq0j.png" group-title="Gavang",27/12 19:00 | Heart of Midlothian F.C. vs Hibernian F.C.
+https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn2v82m0v.png" group-title="Gavang",27/12 19:00 | BG Pathum United vs Lamphun Warriors
-https://live2.zktsva.app/live/795819.m3u8
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyk8v7ryk.png" group-title="Gavang",27/12 19:00 | Persib Bandung vs PSIM Yogyakarta
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h63wgxq86.png" group-title="Gavang",27/12 19:15 | Kuching City FC vs Star City Football Club
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h61nklq86.png" group-title="Gavang",27/12 19:30 | Anderlecht vs Sint-Truidense
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhv9p6ymd7.png" group-title="Gavang",27/12 20:00 | Kelantan Red Warrior vs Melaka FC
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxdp2dqo9.png" group-title="Gavang",27/12 21:00 | Coventry City vs Chelsea
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhngxoxqvy.png" group-title="Gavang",27/12 21:00 | AVS Futebol SAD vs Porto B
@@ -45,8 +27,6 @@ https://live2.zktsva.app/live/307240.m3u8
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghlwyz7moe.png" group-title="Gavang",27/12 22:00 | Enppi vs Bank El Ahly
 https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj47x0m2w.png" group-title="Gavang",27/12 22:00 | Accra Hearts of Oak vs Ashanti Gold
-https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghly303moe.png" group-title="Gavang",27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghen22kr6o.png" group-title="Gavang",27/12 23:00 | Al Nassr vs Al-Wasl SC
