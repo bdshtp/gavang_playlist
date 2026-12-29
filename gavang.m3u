@@ -1,30 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkzov6rz8.png" group-title="Gavang",29/12 19:25 | Al Bukayriyah vs Al Najma(KSA)
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgp5kor51.png" group-title="Gavang",29/12 19:45 | Al Okhdood vs Al-Orobah FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4hyepd1q0j.png" group-title="Gavang",29/12 19:55 | Dubai United vs Khor Fakkan SSC
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghkv1zor6o.png" group-title="Gavang",29/12 19:55 | Al-Sharjah vs Al-Nasr Dubai
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zhvjjkgql0.png" group-title="Gavang",29/12 20:00 | Al-Arabi(JOR) vs Al-Hussein SC (Irbid)
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllh4exoyqvy.png" group-title="Gavang",29/12 20:00 | Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5ky97ql0.png" group-title="Gavang",29/12 22:00 | Wadi Degla SC vs Asyut Petroleum
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvjyodmd7.png" group-title="Gavang",29/12 22:00 | Tala'ea El Gaish vs Ceramica Cleopatra FC
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn8ww3m0v.png" group-title="Gavang",29/12 22:00 | Al Talaba vs Mosul FC
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohloz0lq1z.png" group-title="Gavang",29/12 22:25 | Al Wehda Mecca vs Jeddah Sports Club
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryoh7vozeq1z.png" group-title="Gavang",29/12 22:45 | Al-Ain FC vs Ajman
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergphk331gr8k.png" group-title="Gavang",29/12 23:00 | Al Wehdat vs Al-Jazeera
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6ko63q86.png" group-title="Gavang",29/12 23:45 | CR Temouchent vs USM Alger
-https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhn6xjvqvy.png" group-title="Gavang",30/12 01:00 | Wrexham vs Blackburn Rovers
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkd365r1g.png" group-title="Gavang",30/12 01:00 | Penafiel vs Amarante
@@ -67,6 +41,8 @@ https://live2.zktsva.app/live/303098.m3u8
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk69jkmd7.png" group-title="Gavang",30/12 19:55 | Shabab Al Ahli vs Ittihad Kalba FC
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhlp4knryk.png" group-title="Gavang",30/12 19:55 | Al Wahda(UAE) vs Hatta
+https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09h5nno4rz8.png" group-title="Gavang",30/12 20:00 | Al-Baqaa vs Shabab Al Ordon
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6e22jqg8.png" group-title="Gavang",30/12 20:30 | Al-Mina'a SC vs Al Shorta
@@ -84,13 +60,13 @@ https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhg5ejvrep.png" group-title="Gavang",30/12 23:00 | Newroz SC(IRQ) vs Erbil SC
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh61dnkqg8.png" group-title="Gavang",31/12 01:00 | SL Benfica B vs Sporting CP B
-https://live2.zktsva.app/live/303098.m3u8
+https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh9ozwem7v.png" group-title="Gavang",31/12 01:00 | Feirense vs CD Tondela
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjde3pm2w.png" group-title="Gavang",31/12 02:30 | Crystal Palace vs Bournemouth AFC
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjde33m2w.png" group-title="Gavang",31/12 02:30 | Fulham vs Arsenal
-https://live2.zktsva.app/live/795819.m3u8
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h68n0lmoj.png" group-title="Gavang",31/12 02:30 | Manchester United vs Sunderland
 https://live2.zktsva.app/live/097815.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgd407rep.png" group-title="Gavang",31/12 02:30 | Newcastle United vs Nottingham Forest
@@ -127,10 +103,10 @@ https://live2.zktsva.app/live/931452.m3u8
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwjoojryo.png" group-title="Gavang",31/12 21:00 | Duhok SC vs Al-Kahraba Club
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6xoevmoj.png" group-title="Gavang",31/12 22:00 | Naft Missan vs Karbala'a
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhy4wywryk.png" group-title="Gavang",31/12 22:10 | Al Kholood vs Al Hazem
 https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6xoevmoj.png" group-title="Gavang",31/12 23:00 | Naft Missan vs Karbala'a
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhv9dvpmd7.png" group-title="Gavang",01/01 00:00 | Al Ittihad vs Al Taawoun
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkzl6prz8.png" group-title="Gavang",01/01 11:00 | Auckland FC vs Adelaide United
