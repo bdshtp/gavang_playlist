@@ -1,30 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkx3znr1g.png" group-title="Gavang",01/01 19:30 | Millwall vs Wolverhampton Wanderers
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgpzgor51.png" group-title="Gavang",01/01 19:50 | Abha vs Al Fateh
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkjwwpr1g.png" group-title="Gavang",01/01 20:30 | Ghaz Al Shamal vs Diyala
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj6dj6m2w.png" group-title="Gavang",01/01 21:00 | Neom SC vs Al Ahli SC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh6jdxvqg8.png" group-title="Gavang",01/01 22:00 | Birmingham City vs Portsmouth
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghg9z1jq82.png" group-title="Gavang",01/01 22:00 | Bristol City vs West Ham United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghnjv1vm0v.png" group-title="Gavang",01/01 22:00 | Derby County vs Blackburn Rovers
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whw4zevryo.png" group-title="Gavang",01/01 22:00 | Middlesbrough vs Preston North End
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6nj99moj.png" group-title="Gavang",01/01 22:00 | Norwich City vs Lincoln City
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhg4y18rep.png" group-title="Gavang",01/01 22:00 | Watford vs Queens Park Rangers
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxpvknqo9.png" group-title="Gavang",01/01 22:00 | West Bromwich Albion vs Stoke City
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghlzn17moe.png" group-title="Gavang",01/01 22:00 | Southampton vs Cardiff City
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hn8en5qdy.png" group-title="Gavang",01/01 23:30 | Al Nassr vs Al Hilal
-https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh90ze1m7v.png" group-title="Gavang",02/01 00:30 | Burnley vs Sheffield United
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdez3m2w.png" group-title="Gavang",02/01 03:00 | Leeds United vs Everton
@@ -39,8 +13,12 @@ https://live2.zktsva.app/live/306290.m3u8
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgvjk1r51.png" group-title="Gavang",02/01 14:00 | WS Wanderers Women vs Adelaide United Women
 https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zhvg11oql0.png" group-title="Gavang",02/01 15:30 | Shan United vs Yangon City
+https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwnkwvryo.png" group-title="Gavang",02/01 15:40 | Sydney FC vs Brisbane Roar
 https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryoh7j226q1z.png" group-title="Gavang",02/01 16:00 | Hantharwady United vs Dagon Star United
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe60wpr6o.png" group-title="Gavang",02/01 17:00 | Juventus Youth vs Bologna U20
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjev7pm2w.png" group-title="Gavang",02/01 17:00 | Lecce U20 vs Empoli Youth
