@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkzl6prz8.png" group-title="Gavang",01/01 11:00 | Auckland FC vs Adelaide United
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghkjpowr6o.png" group-title="Gavang",01/01 11:45 | Kashima Antlers vs Gamba Osaka
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h6jyndq86.png" group-title="Gavang",01/01 13:00 | Newcastle Jets Women vs Wellington Phoenix Women
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hn8xl6qdy.png" group-title="Gavang",01/01 14:00 | North District vs Eastern SC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohloke4q1z.png" group-title="Gavang",01/01 15:00 | Western Sydney Wanderers FC vs Macarthur FC
-https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkx3znr1g.png" group-title="Gavang",01/01 19:30 | Millwall vs Wolverhampton Wanderers
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgpzgor51.png" group-title="Gavang",01/01 19:50 | Abha vs Al Fateh
