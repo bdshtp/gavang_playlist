@@ -1,32 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4zk6er8k.png" group-title="Gavang",02/01 12:50 | Sydney FC Women vs Brisbane Roar Women
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgpve4r51.png" group-title="Gavang",02/01 14:00 | Eastern District vs Lee Man
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgvjk1r51.png" group-title="Gavang",02/01 14:00 | WS Wanderers Women vs Adelaide United Women
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zhvg11oql0.png" group-title="Gavang",02/01 15:30 | Shan United vs Yangon City
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwnkwvryo.png" group-title="Gavang",02/01 15:40 | Sydney FC vs Brisbane Roar
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryoh7j226q1z.png" group-title="Gavang",02/01 16:00 | Hantharwady United vs Dagon Star United
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe60wpr6o.png" group-title="Gavang",02/01 17:00 | Juventus Youth vs Bologna U20
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjev7pm2w.png" group-title="Gavang",02/01 17:00 | Lecce U20 vs Empoli Youth
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4hyzn22q86.png" group-title="Gavang",02/01 18:00 | Song Lam Nghe An vs PVF-CAND FC
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09h54v96rz8.png" group-title="Gavang",02/01 18:00 | Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehjyk2or51.png" group-title="Gavang",02/01 18:00 | Bac Ninh vs Van Hien University
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/3glrw7hnewx4qdy.png" group-title="Gavang",02/01 18:30 | Cagliari vs Genoa
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgedo0q82.png" group-title="Gavang",02/01 19:30 | Dundee F.C. vs Dundee United
-https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvdo34md7.png" group-title="Gavang",02/01 19:30 | Brighton Hove Albion vs Manchester United
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgedo0q82.png" group-title="Gavang",02/01 19:30 | Dundee F.C. vs Dundee United
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhg41gvrep.png" group-title="Gavang",02/01 20:00 | Rayo Vallecano vs Atletico Madrid
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe63e9r6o.png" group-title="Gavang",02/01 20:00 | Eibar vs Real Sociedad B
